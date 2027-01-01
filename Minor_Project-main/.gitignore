@@ -1,0 +1,28 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Java / Maven
+target/
+oracleJdk-27/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
